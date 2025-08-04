@@ -35,5 +35,5 @@ A comprehensive platform providing emotional support and risk assessment for dom
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/dv-support-system.git
-   cd dv-support-system
+   git clone https://github.com/GraceDebra/Domestic-Violence-Support-System.git 
+   cd DV_support_system
